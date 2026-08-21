@@ -1,0 +1,17 @@
+# 환경 변수 / 시크릿
+web/.env
+web/.env.*
+!web/.env.example
+
+# Node
+web/node_modules/
+web/.next/
+web/out/
+web/*.tsbuildinfo
+
+# 로컬 데이터 저장소 (호가/실거래가/목표가 기록)
+web/data/*.json
+
+# 국내 PC 폴러용 파이썬 가상환경
+poller/.venv/
+poller/__pycache__/

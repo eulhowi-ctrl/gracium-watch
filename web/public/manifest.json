@@ -1,0 +1,9 @@
+{
+  "name": "GraciumWatch - 고덕그라시움 시세 추적",
+  "short_name": "그라시움워치",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f7",
+  "theme_color": "#03c75a",
+  "icons": []
+}
